@@ -1,6 +1,6 @@
 # iMessage MCP server for Keiki
 
-This open-source iMessage MCP server lets Claude Desktop, Cursor, and Claude Code send texts and read replies on a connected iMessage line through Keiki’s [iMessage API](https://onkeiki.com/content/imessage-api-for-ai-products). It runs locally over stdio and does not need a Mac running Messages.
+This open-source iMessage MCP server lets Claude Desktop, Cursor, and Claude Code send texts and read replies on a connected iMessage line through Keiki’s [iMessage API](https://onkeiki.com/imessage-api). It runs locally over stdio and does not need a Mac running Messages.
 
 Keiki runs the line, conversation, and team inbox. This starter exposes messaging tools to an MCP client you control; it does not run a model or install an automatic responder. See the [iMessage MCP server template](https://onkeiki.com/templates/imessage-mcp-server) for the setup overview.
 

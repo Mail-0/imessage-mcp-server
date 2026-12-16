@@ -4,6 +4,8 @@ This open-source iMessage MCP server lets Claude Desktop, Cursor, and Claude Cod
 
 Keiki runs the line, conversation, and team inbox. This starter exposes messaging tools to an MCP client you control; it does not run a model or install an automatic responder. See the [iMessage MCP server template](https://onkeiki.com/templates/imessage-mcp-server) for the setup overview.
 
+Browse the server and its tools in the [Glama MCP directory](https://glama.ai/mcp/servers/@Mail-0/imessage-mcp-server).
+
 ## How do I run the iMessage MCP server?
 
 1. Connect an eligible iMessage line in Keiki. Shared test numbers do not appear in the Developer Messaging API.

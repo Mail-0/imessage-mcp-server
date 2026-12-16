@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Mail-0/imessage-mcp-server",
+  "title": "Keiki iMessage MCP Server",
+  "description": "Send iMessage texts and read replies through the Keiki iMessage API.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/Mail-0/imessage-mcp-server",
+    "source": "github"
+  },
+  "websiteUrl": "https://onkeiki.com/templates/imessage-mcp-server"
+}
